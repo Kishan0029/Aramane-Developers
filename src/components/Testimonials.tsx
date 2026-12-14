@@ -57,7 +57,7 @@ export const Testimonials = () => {
               <figcaption data-testid="testimonial-author" className="mt-8">
                 <span className="text-xs uppercase tracking-[0.25em] text-ink">{current.name}</span>
                 <span className="mt-1.5 block text-[0.65rem] uppercase tracking-[0.25em] text-golddark">
-                  {current.project}
+                  {current.place}
                 </span>
               </figcaption>
             </motion.figure>

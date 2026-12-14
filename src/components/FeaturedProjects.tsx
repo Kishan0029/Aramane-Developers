@@ -162,21 +162,11 @@ export const FeaturedProjects = () => (
             {PREVIOUS_PROJECTS.heading}
           </h2>
         </Reveal>
-        <ul className="mt-10 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
-          {PREVIOUS_PROJECTS.items.map((p, i) => (
-            <li key={p.id}>
-              <Reveal delay={i * 0.08}>
-                <div className="border-t border-white/15 pt-6">
-                  <p className="text-[0.66rem] font-medium uppercase tracking-[0.22em] text-gold">
-                    Completed
-                  </p>
-                  <h3 className="mt-4 font-serif text-2xl font-light text-sand">{p.name}</h3>
-                  <p className="mt-2 text-sm tracking-wide text-sand_mute">{p.location}</p>
-                </div>
-              </Reveal>
-            </li>
-          ))}
-        </ul>
+        <Reveal delay={0.1}>
+          <p className="mt-8 border-t border-white/15 pt-8 font-serif text-2xl font-light leading-snug text-sand/90 sm:text-3xl">
+            {PREVIOUS_PROJECTS.summary}
+          </p>
+        </Reveal>
       </div>
     </div>
   </section>

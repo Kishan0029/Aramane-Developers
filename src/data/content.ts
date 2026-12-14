@@ -122,12 +122,7 @@ export const PROJECTS: ProjectItem[] = [
 
 export const PREVIOUS_PROJECTS = {
   heading: "Previously Completed Projects",
-  items: [
-    { id: "bangalore-1", name: "Plotted Development", location: "Bangalore" },
-    { id: "bangalore-2", name: "Plotted Development", location: "Bangalore" },
-    { id: "bangalore-3", name: "Plotted Development", location: "Bangalore" },
-    { id: "kolar-1", name: "Plotted Development", location: "Kolar" },
-  ],
+  summary: "5 large-scale plotted development projects completed.",
 };
 
 export const WHY_SECTION = {
@@ -264,19 +259,19 @@ export const TESTIMONIALS = [
     quote:
       "From the first site visit to the day we received our keys, everything felt considered. The detailing in our home is something we notice every single day.",
     name: "Priya & Rohan Sharma",
-    project: "Aramane One, Indiranagar",
+    place: "Bangalore",
   },
   {
     quote:
       "Transparent pricing, an on-time handover, and a home that lives even better than it photographs. We could not have asked for more.",
     name: "Anita Desai",
-    project: "Aramane Court, Whitefield",
+    place: "Bangalore",
   },
   {
     quote:
       "As an NRI buyer, I expected complications. Instead, every question was answered and every promise kept — from twelve thousand kilometres away.",
     name: "Vikram Menon",
-    project: "Aramane Heights, Sadashivanagar",
+    place: "Bangalore",
   },
 ];
 
