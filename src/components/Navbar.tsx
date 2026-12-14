@@ -17,7 +17,8 @@ import {
   Clock,
   Coins,
 } from "lucide-react";
-import { BRAND, NAV_LINKS, ALLIED_SERVICES } from "../data/content";
+import Image from "next/image";
+import { NAV_LINKS, ALLIED_SERVICES } from "../data/content";
 
 const ICON_MAP: Record<string, React.ElementType> = {
   Sparkles,
@@ -96,18 +97,19 @@ export const Navbar = ({ forceSolid = false }: { forceSolid?: boolean }) => {
             href="/"
             data-testid="navbar-logo"
             aria-label="Aramane Developers home"
-            className={`leading-none transition-colors duration-500 ${
-              lightText ? "text-sand" : "text-ink"
-            }`}
+            className="block shrink-0"
           >
-            <span className="font-serif text-2xl tracking-[0.18em]">{BRAND.name}</span>
-            <span
-              className={`mt-1 block text-[0.55rem] uppercase tracking-[0.5em] ${
-                lightText ? "text-sand/70" : "text-stone_mute"
+            {/* The file is white; brightness-0 turns it black on the light header only. */}
+            <Image
+              src="/assets/logo-white.png"
+              alt=""
+              width={1048}
+              height={135}
+              loading="eager"
+              className={`h-5 w-auto transition-[filter] duration-500 md:h-6 ${
+                solid ? "brightness-0" : ""
               }`}
-            >
-              {BRAND.sub}
-            </span>
+            />
           </a>
 
           <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">

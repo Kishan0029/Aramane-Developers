@@ -16,16 +16,12 @@ export const NAV_LINKS = [
 ];
 
 export const HERO = {
-  image: "/assets/hero-sunny-highrise.webp",
-  imageAlt: "Sunny High-Rise Complex Amid Lush Greenery - Aramane Developers",
+  image: "/assets/highrise-sunset.webp",
+  imageAlt: "High-rise towers and a glass commercial block at sunset - Aramane Developers",
   images: [
     {
-      src: "/assets/hero-sunny-highrise.webp",
-      alt: "Sunny High-Rise Complex Amid Lush Greenery - Aramane Developers",
-    },
-    {
-      src: "/assets/hero-lush-modern.webp",
-      alt: "Lush Modern Apartment Complex - Aramane Developers",
+      src: "/assets/highrise-sunset.webp",
+      alt: "High-rise towers and a glass commercial block at sunset - Aramane Developers",
     },
   ],
   eyebrow: "BENGALURU · EST. WITH INTENT",
@@ -43,21 +39,17 @@ export const INTRO = {
   paragraph:
     "Aramane Developers is a Bengaluru-based real estate studio shaped by a simple belief: a home should outlast trends. Every address we create begins with light, landscape and proportion — and is delivered with complete transparency, from the first drawing to the final handover.",
   linkLabel: "Know more about us",
-  image:
-    "https://images.unsplash.com/photo-1786011243992-808eb40e0144?auto=format&fit=crop&w=1400&q=80",
-  imageAlt: "Private villa courtyard and pool at night",
 };
 
 export const METRICS = [
   { value: 40, suffix: "+", label: "Years of Experience" },
-  { value: 30, suffix: "+", label: "Projects Delivered" },
-  { value: 5, suffix: "M+", label: "Sq. Ft. Built" },
-  { value: 10000, suffix: "+", label: "Happy Families" },
+  { value: 5, suffix: "+", label: "Projects Delivered" },
+  { value: 1, suffix: "M+", label: "Sq. Ft. Developed" },
+  { value: 1000, suffix: "+", label: "Happy Families" },
 ];
 
 export const PROJECTS_SECTION = {
   eyebrow: "OUR PROJECTS",
-  heading: "Where we build next",
   viewAllLabel: "View All Projects",
 };
 
@@ -76,35 +68,35 @@ export interface ProjectItem {
 export const PROJECTS: ProjectItem[] = [
   {
     id: "assets-adhya",
-    name: "Assets Aadhya",
+    name: "Plotted Development at Bidadi",
     location: "Hampapura, Mysore Road",
     type: "Premium Residential Plots · 8 Acres · 115 Plots",
     status: "Ready to Occupy",
     testId: "project-card-assets-adhya",
     image: "/assets/assets-aadhya-poster.webp",
-    alt: "Assets Aadhya Premium Residential Plots in 8 acres 115 plots at Hampapura Mysore Road",
+    alt: "Plotted Development at Bidadi - Premium Residential Plots in 8 acres 115 plots at Hampapura Mysore Road",
     isPoster: true,
   },
   {
     id: "krb-township",
     name: "KRB Township",
-    location: "Jayasandra, Karnataka",
+    location: "Kolar, Karnataka",
     type: "Premium Residential Plots · JD Project 35 Acres",
     status: "Ready to Occupy",
     testId: "project-card-krb-township",
     image: "/assets/krb-township-poster.webp",
-    alt: "KRB Township Premium Residential Plots JD Project 35 Acres at Jayasandra Nukkanahalli",
+    alt: "KRB Township Premium Residential Plots JD Project 35 Acres at Nukkanahalli, Kolar",
     isPoster: true,
   },
   {
     id: "chandapura-ongoing",
-    name: "57,000 Sq. Ft. Apartment Project",
-    location: "Near Narayana Hrudayalaya, Chandapura",
-    type: "Residential Apartment Project · 57,000 Sq. Ft.",
+    name: "1,25,000 Sq. Ft. Apartment Project",
+    location: "Chandapura, Bangalore",
+    type: "Residential Apartment Project · 1,25,000 Sq. Ft.",
     status: "Ongoing",
     testId: "project-card-chandapura",
-    image: "/assets/chandapura-lush-apartment.webp",
-    alt: "Lush Modern Apartment Complex - 57,000 sq.ft. Apartment Project near Narayana Hrudayalaya Chandapura",
+    image: "/assets/chandapura-sunset.webp",
+    alt: "Apartment complex at sunset - 1,25,000 sq.ft. project near Narayana Hrudayalaya, Chandapura, Bangalore",
   },
   {
     id: "electronic-city-upcoming",
@@ -113,8 +105,8 @@ export const PROJECTS: ProjectItem[] = [
     type: "3.5 Acre High Rise Apartment · JD + Outright",
     status: "Upcoming",
     testId: "project-card-electronic-city",
-    image: "/assets/electronic-city-sunny-highrise.webp",
-    alt: "Sunny High-Rise Complex Amid Lush Greenery - 3.5 Acre High Rise Apartment Electronic City",
+    image: "/assets/highrise-sunset.webp",
+    alt: "High-rise towers at sunset - 3.5 Acre High Rise Apartment Electronic City",
   },
   {
     id: "township-plotted-upcoming",
@@ -123,10 +115,20 @@ export const PROJECTS: ProjectItem[] = [
     type: "25 Acres of Own Land · Township Plotted Development",
     status: "Upcoming",
     testId: "project-card-township",
-    image: "/assets/township-masterplan.webp",
-    alt: "Colorful Bird's-Eye Neighborhood Masterplan - 25 Acres of Own Land Township Plotted Development",
+    image: "/assets/township-aerial.webp",
+    alt: "Aerial view of a plotted layout with roads and a park - 25 Acres of Own Land Township Plotted Development",
   },
 ];
+
+export const PREVIOUS_PROJECTS = {
+  heading: "Previously Completed Projects",
+  items: [
+    { id: "bangalore-1", name: "Plotted Development", location: "Bangalore" },
+    { id: "bangalore-2", name: "Plotted Development", location: "Bangalore" },
+    { id: "bangalore-3", name: "Plotted Development", location: "Bangalore" },
+    { id: "kolar-1", name: "Plotted Development", location: "Kolar" },
+  ],
+};
 
 export const WHY_SECTION = {
   eyebrow: "WHY ARAMANE",
@@ -287,8 +289,8 @@ export const CONTACT = {
   phone: "+91 94800 08899",
   email: "info@aramanedevelopers.com",
   interests: [
-    "57,000 Sq. Ft. Chandapura Apartments",
-    "Assets Adhya Plots (Mysore Road)",
+    "1,25,000 Sq. Ft. Chandapura Apartments",
+    "Plotted Development at Bidadi",
     "KRB Township Plots (Nukkanahalli)",
     "Electronic City High-Rise",
     "25-Acre Plotted Township",

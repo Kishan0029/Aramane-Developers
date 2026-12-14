@@ -1,14 +1,18 @@
-import { BRAND, NAV_LINKS, FOOTER } from "../data/content";
+import Image from "next/image";
+import { NAV_LINKS, FOOTER } from "../data/content";
 
 export const Footer = () => (
   <footer data-testid="footer-container" className="bg-charcoal py-16 md:py-20">
     <div className="mx-auto max-w-7xl px-6 md:px-12 lg:px-20">
       <div className="flex flex-col gap-12 md:flex-row md:items-start md:justify-between">
         <div>
-          <p className="font-serif text-3xl tracking-[0.15em] text-sand">{BRAND.name}</p>
-          <p className="mt-1.5 text-[0.55rem] uppercase tracking-[0.5em] text-sand_mute">
-            {BRAND.sub}
-          </p>
+          <Image
+            src="/assets/logo-white.png"
+            alt="Aramane Developers"
+            width={1048}
+            height={135}
+            className="h-7 w-auto"
+          />
           <p className="mt-6 max-w-xs text-sm leading-relaxed text-sand_mute">{FOOTER.tagline}</p>
         </div>
 

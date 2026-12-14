@@ -69,13 +69,13 @@ export const CompletedProjects = () => {
                   </h3>
                 </div>
                 <div className="flex items-center justify-between sm:justify-end gap-4 pl-7 sm:pl-0">
-                  <p className="text-left sm:text-right text-[0.6rem] uppercase leading-relaxed tracking-[0.2em] text-stone_mute sm:text-[0.65rem] max-w-xs md:max-w-md">
+                  <p className="text-left sm:text-right text-sm font-medium uppercase leading-relaxed tracking-[0.14em] text-ink md:text-base max-w-xs md:max-w-xl">
                     {p.descriptor}
-                    <span className="block text-gold/80 mt-0.5">{p.year}</span>
+                    <span className="block text-xs font-semibold text-[#7D6534] mt-1 md:text-sm">{p.year}</span>
                   </p>
                   <ArrowUpRight
-                    size={18}
-                    className="shrink-0 text-ink/30 transition-[color,transform] duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-gold"
+                    size={26}
+                    className="shrink-0 text-ink/70 transition-[color,transform] duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-gold"
                   />
                 </div>
               </a>

@@ -93,7 +93,7 @@ export default function AboutPage() {
               {/* Bottom Credential Tag */}
               <div className="mt-8 border-t border-ink/8 pt-6 flex items-center gap-2.5 text-xs text-stone_mute">
                 <ShieldCheck size={16} className="text-gold shrink-0" />
-                <span>Custodian of 30+ Delivered Projects across Karnataka</span>
+                <span>Custodian of 5+ Delivered Projects across Karnataka</span>
               </div>
             </div>
 
@@ -121,7 +121,7 @@ export default function AboutPage() {
                       Sandeep Kopparam
                     </h2>
                     <p className="mt-1 text-xs text-stone_mute">
-                      B.Arch (MSRIT) · M.Sc Real Estate & Construction (Reading, UK)
+                      B.Arch (MSRIT) · M.Sc Real Estate & Construction (Reading, UK) · MRICS · MCIOB · PGDM
                     </p>
                   </div>
                 </div>
