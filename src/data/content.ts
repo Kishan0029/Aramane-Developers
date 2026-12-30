@@ -111,7 +111,7 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: "township-plotted-upcoming",
     name: "Township Plotted Development",
-    location: "Bengaluru, Karnataka",
+    location: "Hampapura, Bidadi, Bangalore",
     type: "25 Acres of Own Land · Township Plotted Development",
     status: "Upcoming",
     testId: "project-card-township",
@@ -271,7 +271,7 @@ export const TESTIMONIALS = [
     quote:
       "As an NRI buyer, I expected complications. Instead, every question was answered and every promise kept — from twelve thousand kilometres away.",
     name: "Vikram Menon",
-    place: "Bangalore",
+    place: "Kolar",
   },
 ];
 

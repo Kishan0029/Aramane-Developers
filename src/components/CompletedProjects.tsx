@@ -60,7 +60,15 @@ export const CompletedProjects = () => {
                   i === COMPLETED_PROJECTS.length - 1 ? "border-b" : ""
                 }`}
               >
-                <div className="flex items-baseline gap-4 md:gap-8">
+                {/* Touch screens have no hover, so the picture sits in the row itself. */}
+                <img
+                  src={p.image}
+                  alt={p.name}
+                  loading="lazy"
+                  decoding="async"
+                  className="mb-2 aspect-[2/1] w-full object-cover sm:mb-0 sm:aspect-[3/2] sm:w-40 sm:shrink-0 lg:hidden"
+                />
+                <div className="flex items-baseline gap-4 sm:mr-auto md:gap-8">
                   <span className="font-serif text-xs sm:text-sm text-stone_mute/60">
                     {String(i + 1).padStart(2, "0")}
                   </span>

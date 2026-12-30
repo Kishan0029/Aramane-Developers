@@ -52,7 +52,7 @@ const ProjectCard = ({
               {project.status}
             </span>
           </div>
-          <span className="text-sand_mute/60 font-light truncate text-right min-w-0">
+          <span className="text-sand_mute/60 font-light text-right min-w-0">
             {project.location}
           </span>
         </div>
